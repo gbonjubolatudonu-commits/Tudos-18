@@ -14,7 +14,7 @@ function Header() {
                animate ={{opacity:1, scale:1}}
                transition={{duration:0.5}}
           className='text-orange-500 text-center md:text-left font-sans '>Hi I am <br />
-             <span className='text-2xl font-bold '>Tudonu Gbonjubola</span>
+             <span className='text-2xl font-bold '>Tudonu Gbolahan</span>
           </ motion.h3>
            <h1 className='text-orange-500 text-3xl mt-10 text-center md:text-left md:text-4xl'>A Software Designer</h1>
 
